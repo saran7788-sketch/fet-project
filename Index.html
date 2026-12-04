@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoWorld - Save Our Planet</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>🌍 EcoWorld</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#awareness">Awareness</a></li>
+                <li><a href="#video">Video</a></li>
+                <li><a href="#pledge">Take Pledge</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Save Earth, Save Life 🌱</h1>
+
+            <p>
+                Small actions today create a greener
+                and healthier tomorrow.
+            </p>
+
+            <a href="#pledge" class="btn">
+                Take Your Pledge
+            </a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About EcoWorld</h2>
+
+        <p>
+            EcoWorld is an environmental awareness
+            platform that encourages people to protect
+            nature and follow eco-friendly habits.
+            Together, we can make our planet cleaner,
+            greener and healthier.
+        </p>
+    </section>
+
+    <section id="awareness">
+        <h2>Save Our Environment</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
+                alt="Green forest">
+
+                <h3>Save Trees</h3>
+
+                <p>
+                    Plant more trees and protect forests
+                    to maintain a healthy environment.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1530053969600-caed2596d242?w=600"
+                alt="Clean water">
+
+                <h3>Save Water</h3>
+
+                <p>
+                    Avoid wasting water and keep our
+                    rivers and lakes clean.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=600"
+                alt="Recycling">
+
+                <h3>Recycle Waste</h3>
+
+                <p>
+                    Reduce plastic usage and recycle
+                    materials whenever possible.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="video">
+        <h2>Learn About Our Planet</h2>
+
+        <p>Watch this environmental awareness video.</p>
+
+        <div class="video-container">
+            <iframe
+                src="https://www.youtube.com/embed/2qK9g1c7j8A"
+                title="Environmental Awareness Video"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <section id="pledge">
+        <h2>Take an Eco Pledge 🌿</h2>
+
+        <p>Promise to do something good for our planet!</p>
+
+        <form id="pledgeForm">
+
+            <input
+                type="text"
+                id="userName"
+                placeholder="Enter your name"
+                required>
+
+            <select id="ecoAction" required>
+                <option value="">Select your eco-friendly action</option>
+                <option value="Plant more trees">Plant more trees</option>
+                <option value="Save water">Save water</option>
+                <option value="Avoid plastic">Avoid plastic</option>
+                <option value="Save electricity">Save electricity</option>
+                <option value="Recycle waste">Recycle waste</option>
+            </select>
+
+            <button type="submit">Submit My Pledge</button>
+
+        </form>
+    </section>
+
+    <section id="community">
+        <h2>Our Green Community 💚</h2>
+
+        <div id="pledgeList">
+            <p>No pledges yet. Be the first!</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 EcoWorld | Protect Nature, Protect Future 🌍</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
