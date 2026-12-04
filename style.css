@@ -1,1 +1,232 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
 
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f1f8f2;
+    color: #263b2a;
+}
+
+header {
+    background-color: #14532d;
+    padding: 18px 6%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar h2 {
+    color: white;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #a7f3d0;
+}
+
+.hero {
+    min-height: 500px;
+    background:
+        linear-gradient(rgba(0, 40, 15, 0.6),
+        rgba(0, 40, 15, 0.6)),
+        url("https://images.unsplash.com/photo-1448375240586-882707db888b?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: #86efac;
+    color: #14532d;
+    padding: 14px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: white;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #166534;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+#about p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+    width: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #15803d;
+    margin: 18px;
+}
+
+.card p {
+    padding: 0 18px 22px;
+    line-height: 1.6;
+}
+
+.video-container {
+    max-width: 750px;
+    margin: 25px auto 0;
+}
+
+.video-container iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 12px;
+}
+
+#pledge {
+    background-color: #dcfce7;
+}
+
+form {
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+input, select {
+    padding: 15px;
+    border: 1px solid #86b99a;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+form button {
+    padding: 15px;
+    background-color: #15803d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #14532d;
+}
+
+#pledgeList {
+    max-width: 700px;
+    margin: auto;
+}
+
+.pledge-item {
+    background-color: white;
+    padding: 18px;
+    margin: 15px 0;
+    border-left: 5px solid #16a34a;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+footer {
+    background-color: #14532d;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .navbar ul {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+}
